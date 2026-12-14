@@ -16,7 +16,7 @@
        Pré-header:  Garanta sua presença no Connections 2027 antes da mudança de valor
        KV:          kv-connections-regua-01.jpg (Pampulha (Mineirão, lagoa e Igrejinha) + logo SQUAD Connections 4ª edição + "Grandes conexões começam com uma decisão" + data · 1200x880 @2x)
        Link do CTA: https://connections.squadrealty.com.br
-       Variáveis:   {{lead.nome}} (nome do lead no RD). O descadastro é o rodapé automático do RD.
+       Variáveis:   *|NOME|* · *||UNSUBSCRIBE_LINK||* (padrão do RD Station, igual aos e-mails anteriores)
        Imagens:     servidas de https://raw.githubusercontent.com/beatinyx/emails-connections/main/img/
        Fonte:       SQUAD REALTY | SQUAD Connections 2027 | RÉGUA DE E-MAILS CONNE.pdf
        (Os cards e legendas de WhatsApp da régua ficam de fora por enquanto.)
@@ -74,7 +74,7 @@
       .cn-wrap    { width:100% !important; max-width:100% !important; }
       .cn-gutter  { padding-left:24px !important; padding-right:24px !important; }
       .cn-title   { font-size:28px !important; line-height:34px !important; }
-      .cn-selo    { font-size:11px !important; letter-spacing:0.06em !important; padding:7px 12px !important; }
+      .cn-selo    { font-size:11px !important; letter-spacing:0.06em !important; padding:7px 14px !important; }
       .cn-kv      { width:100% !important; max-width:100% !important; height:auto !important; }
       .cn-col     { display:block !important; width:100% !important; }
       .cn-col-gap { padding-top:20px !important; }
@@ -114,11 +114,11 @@
             <td class="cn-gutter" align="left" style="padding:8px 48px 0 48px;">
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                 <tr>
-                  <td align="left">
-                    <!-- Selo de destaque -->
-                    <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate !important;">
+                  <td align="center">
+                    <!-- Selo de destaque: centralizado, em outline amarelo -->
+                    <table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" style="margin:0 auto; border-collapse:separate !important;">
                       <tr>
-                        <td class="cn-selo" bgcolor="#FABC37" style="white-space:nowrap; padding:7px 14px; background-color:#FABC37; border-radius:999px; font-size:12px; line-height:14px; letter-spacing:0.14em; text-transform:uppercase; color:#2E2D2C; font-weight:700;">Vagas limitadas</td>
+                        <td class="cn-selo cn-accent" align="center" style="white-space:nowrap; padding:7px 16px; border:1px solid #FABC37; border-radius:999px; font-size:12px; line-height:14px; letter-spacing:0.14em; text-transform:uppercase; color:#FABC37; font-weight:700;">Vagas limitadas</td>
                       </tr>
                     </table>
                   </td>
@@ -133,7 +133,7 @@
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                 <tr>
                   <td class="cn-fg" style="font-size:16px; line-height:26px; color:#FFFFFF; font-weight:500;">
-                    Olá, {{lead.nome}}!
+                    Olá, *|NOME|*!
                   </td>
                 </tr>
                 <tr><td height="20" style="height:20px; line-height:20px; font-size:0;">&nbsp;</td></tr>
@@ -318,10 +318,10 @@
             <td class="cn-gutter" align="left" style="padding:28px 48px 44px 48px;">
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                 <tr>
-                  <!-- O link de descadastro entra no rodapé automático do RD Station. -->
                   <td style="font-size:11px; line-height:18px; letter-spacing:0.02em; color:#807E7B; font-weight:400;">
                     Você recebeu este e-mail porque demonstrou interesse no SQUAD Connections.<br />
-                    Em caso de dúvidas, responda esta mensagem.
+                    Em caso de dúvidas, responda esta mensagem.<br />
+                    Caso não queira mais receber estes e-mails, <a href="*||UNSUBSCRIBE_LINK||*" target="_blank" style="color:#BCBBBB; text-decoration:underline;">cancele sua inscrição</a>.
                   </td>
                 </tr>
               </table>
